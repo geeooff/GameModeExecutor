@@ -35,7 +35,7 @@ tracing-subscriber = { version = "0.3", features = ["env-filter", "local-time"] 
 # Microsoft's own bindings, and nothing else for Win32. Every feature below is
 # used; `cargo build` is the check, since a function is only generated when
 # all the features its signature needs are on.
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Foundation",
     # CreateEventW and CreateMutexW take SECURITY_ATTRIBUTES, even as None.
     "Win32_Security",
