@@ -66,7 +66,7 @@ pub fn configuration() -> Option<PathBuf> {
             let action: IExecAction = task.Definition()?.Actions()?.get_Item(1)?.cast()?;
             let mut arguments = BSTR::new();
             action.Arguments(&mut arguments)?;
-            Ok(arguments.to_string())
+            Ok(arguments.display().to_string())
         })()
     }
     .ok();

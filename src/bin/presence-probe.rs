@@ -252,7 +252,10 @@ fn cmd_activate(hold: u64, linger: u64) -> windows::core::Result<()> {
                 started.elapsed().as_secs_f32() * 1000.0
             ));
             match object.GetRuntimeClassName() {
-                Ok(name) => log(&format!("activate: runtime class name = {name}")),
+                Ok(name) => log(&format!(
+                    "activate: runtime class name = {}",
+                    name.display()
+                )),
                 Err(error) => log(&format!("activate: GetRuntimeClassName failed: {error}")),
             }
         }
