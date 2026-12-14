@@ -31,7 +31,7 @@ the pages keep the history.
 | 18 | [When the game is gone and nobody is there](18-game-gone-nobody-there.md) | proposed, not decided |
 | 19 | [Starting from Windows' Startup list](19-startup-list.md) | shipped in 0.5.0; every path seen; an Office update to see |
 | 20 | [The build chain, official and kept current](20-build-chain.md) | built 2026-10-17; attestation seen on 0.5.0; an update that waits still to see |
-| 21 | [Moving to windows-rs 0.100](21-windows-rs-0100.md) | proposed; waiting for `windows` 0.100 |
+| 21 | [Moving to windows-rs 0.101](21-windows-rs-0101.md) | verified in the field 2026-12-14 |
 
 Logging came before the icon, so the icon was written in the final log
 vocabulary; the windowless build came before it too, so the window and message

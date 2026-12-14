@@ -31,7 +31,7 @@ what to take.
 
 On `deps-YYYY-MM-DD`, from `main`, one commit per dependency, or per family
 that moves together. The windows-rs crates (`windows`, `windows-registry`)
-are one family: one does not move without the other ([Lot 21](../../../docs/design/21-windows-rs-0100.md)).
+are one family: one does not move without the other ([Lot 21](../../../docs/design/21-windows-rs-0101.md)).
 
 1. **Read the upgrade path first**: the changelog, release notes or migration
    guide of every version between the locked one and the target, from the
